@@ -1,0 +1,15 @@
+BnLeak Dataset — License Notice
+
+Copyright (c) 2026 BnLeak dataset contributors.
+
+The BnLeak dataset files are offered under the Creative Commons Attribution 4.0 International Public License (CC BY 4.0).
+
+You may share and adapt the licensed material, including for commercial purposes, provided you follow the license terms. You must give appropriate credit, include a link to the license, and indicate whether you made changes.
+
+License deed: https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested attribution:
+BnLeak dataset contributors, “BnLeak,” version 1.0, licensed under CC BY 4.0.
+
+This notice applies to the dataset files distributed with this repository. It does not apply to software or third-party materials unless those materials are explicitly identified as covered.
